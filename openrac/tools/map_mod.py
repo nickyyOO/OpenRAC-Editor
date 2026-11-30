@@ -17,9 +17,9 @@ import tempfile
 import games
 import overrides
 
-# A destination's own picture and caption for the flight there (128x128 and 256x32 PNGs in its
-# level's textures): the game shows them in place of the template planet's.
-FLIGHT_PICTURES = ("flight_picture.png", "flight_caption.png")
+# A destination's own pictures in its level's textures, shown in place of the template planet's:
+# the flight there (128x128 and 256x32 PNGs) and the ship's planet list (512x128).
+FLIGHT_PICTURES = ("flight_picture.png", "flight_caption.png", "ship_picture.png")
 
 
 def export_map(packed: Path, project: Path, out: Path, name: str, level: int,

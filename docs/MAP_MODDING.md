@@ -247,7 +247,8 @@ sea's height so nothing under it counts. `--keep-problems` packs a level as it i
 For the flight there, put two PNGs in the level's `textures` folder: `flight_picture.png`
 (128x128, the planet the ship flies to, transparent around it) and `flight_caption.png` (256x32,
 its name). The game shows them in place of the template planet's. Without them the flight shows
-the template's.
+the template's. For the ship's planet list, add `ship_picture.png` (512x128, a view of the planet;
+the list shows about its left 300 columns).
 
 The first add gives the planet an id (`planet/id` in the project's `project.godot`). Keep it: adding again
 updates the same planet instead of adding a second one. **Export the levels again**
